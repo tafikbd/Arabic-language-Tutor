@@ -1,0 +1,26 @@
+"""Conversation state keys for python-telegram-bot ConversationHandler / context.user_data."""
+
+# User data keys
+STATE = "state"
+QUIZ_QUESTIONS = "quiz_questions"
+QUIZ_INDEX = "quiz_index"
+QUIZ_SCORE = "quiz_score"
+QUIZ_ANSWERS = "quiz_answers"
+ROLEPLAY_SCENARIO = "roleplay_scenario"
+ROLEPLAY_HISTORY = "roleplay_history"
+ROLEPLAY_TURNS = "roleplay_turns"
+WAITING_VOICE = "waiting_voice"
+SPEAKING_PROMPT = "speaking_prompt"
+SPEAKING_EXPECTED = "speaking_expected"
+AI_MODE = "ai_mode"
+CURRENT_DAY = "current_day"
+WRITING_TASK = "writing_task"
+
+# States
+S_IDLE = "idle"
+S_QUIZ = "quiz"
+S_ROLEPLAY = "roleplay"
+S_AI_TUTOR = "ai_tutor"
+S_SPEAKING = "speaking"
+S_WRITING = "writing"
+S_LISTENING = "listening"
